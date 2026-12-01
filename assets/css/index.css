@@ -1,0 +1,122 @@
+        :root { font-family: Arial, sans-serif; color: #172033; background: #f3f6fa; }
+        * { box-sizing: border-box; }
+        body { margin: 0; }
+        .site-header { position: relative; z-index: 2000; }
+        .brand { min-width: 0; color: inherit; white-space: normal; }
+        .brand-logo { width: 48px; height: 48px; object-fit: contain; }
+        .brand-title { min-width: 0; }
+        .brand-title strong { display: block; font-size: 16px; }
+        .brand-title span { display: block; margin-top: 4px; color: #64748b; font-size: 12px; }
+        .button { display: inline-flex; align-items: center; justify-content: center; border: 0; border-radius: 7px; padding: 9px 13px; font-size: 14px; font-weight: 600; text-decoration: none; cursor: pointer; }
+        .button[hidden], [hidden] { display: none !important; }
+        .primary { background: #2563eb; color: #fff; }
+        .secondary { background: #e2e8f0; color: #1e293b; }
+        .danger { background: #fee2e2; color: #b91c1c; }
+        .tool-active { background: #0f766e; color: #fff; }
+        .site-header .navbar-nav .btn { flex: 0 0 auto; }
+        .leaflet-top, .leaflet-bottom { z-index: 800; }
+        .notice { margin: 12px 20px 0; padding: 11px 14px; border-radius: 8px; }
+        .message { background: #dcfce7; color: #166534; }
+        .error { background: #fee2e2; color: #991b1b; overflow-wrap: anywhere; }
+        .map-wrap { position: relative; margin: 16px 20px; overflow: hidden; border: 1px solid #dbe3ee; border-radius: 12px; background: #e2e8f0; box-shadow: 0 4px 14px #0f172a0a; }
+        #map { width: 100%; height: min(72vh, 760px); min-height: 420px; }
+        .map-status { position: absolute; z-index: 500; left: 12px; bottom: 12px; max-width: min(420px, calc(100% - 24px)); padding: 8px 11px; border-radius: 7px; background: #fff; box-shadow: 0 1px 5px #0f172a33; color: #475569; font-size: 12px; }
+        .records { margin: 0 20px 24px; border: 1px solid #e2e8f0; border-radius: 12px; background: #fff; box-shadow: 0 4px 14px #0f172a0a; }
+        .records summary { padding: 16px 20px; cursor: pointer; font-weight: 700; }
+        .records-content { padding: 0 20px 20px; }
+        .table-wrap { overflow-x: auto; }
+        table { width: 100%; border-collapse: collapse; }
+        th, td { padding: 10px 12px; border-bottom: 1px solid #e2e8f0; text-align: left; vertical-align: top; }
+        th { background: #f8fafc; font-size: 13px; white-space: nowrap; }
+        td { font-size: 14px; }
+        .actions { white-space: nowrap; }
+        .actions form { display: inline; }
+        .actions .button { padding: 7px 10px; }
+        .image-thumb { display: block; width: 100px; height: 68px; object-fit: cover; border: 1px solid #e2e8f0; border-radius: 6px; }
+        .empty { color: #64748b; text-align: center; padding: 24px; }
+        .leaflet-popup-content { min-width: 160px; }
+        .popup-title { margin: 0 0 8px; font-size: 15px; }
+        .popup-image { display: block; width: 100%; max-width: 260px; max-height: 180px; margin: 0 0 10px; border-radius: 6px; object-fit: cover; }
+        .popup-row { margin: 4px 0; overflow-wrap: anywhere; }
+        .popup-row strong { color: #475569; }
+        .facility-point-marker { cursor: pointer; }
+        .facility-point-marker:hover { filter: drop-shadow(0 1px 3px #0f172a88); }
+        .map-legend-control { max-width: calc(100vw - 36px); }
+        .map-legend-toggle { display: block; width: 100%; min-height: 36px; padding: 8px 11px; border: 1px solid #cbd5e1; border-radius: 7px; background: #fff; color: #172033; font: inherit; font-size: 13px; font-weight: 600; text-align: left; cursor: pointer; }
+        .map-legend-toggle:hover, .map-legend-toggle:focus-visible { background: #eff6ff; border-color: #93c5fd; }
+        .map-legend-toggle:focus-visible { outline: 3px solid #93c5fd; outline-offset: 2px; }
+        .map-legend { width: min(270px, calc(100vw - 60px)); max-height: min(calc(52vh - 120px), 460px); overflow-y: auto; margin-top: 6px; padding: 12px; border: 1px solid #dbe3ee; border-radius: 9px; background: #fff; box-shadow: 0 1px 5px #0f172a33; }
+        .map-legend[hidden] { display: none; }
+        .map-legend h2 { margin: 0 0 8px; font-size: 14px; }
+        .legend-item { display: flex; align-items: center; gap: 8px; margin: 7px 0; color: #334155; font-size: 12px; overflow-wrap: anywhere; }
+        .legend-swatch { flex: 0 0 16px; width: 16px; height: 12px; border: 2px solid #2563eb; background: #60a5fa66; }
+        .legend-swatch.point { width: 12px; height: 12px; border: 0; border-radius: 50%; background: #2563eb; }
+        .legend-swatch.route { height: 0; border: 0; border-top: 3px solid #dc2626; background: none; }
+        .legend-swatch.measure { height: 0; border: 0; border-top: 3px dashed #0f766e; background: none; }
+        .geoserver-legend-section { margin-top: 10px; padding-top: 8px; border-top: 1px solid #e2e8f0; }
+        .geoserver-legend-section h3 { margin: 0 0 6px; font-size: 13px; overflow-wrap: anywhere; }
+        .geoserver-legend-image { display: block; max-width: 100%; height: auto; }
+        .geoserver-legend-error { margin: 0; color: #64748b; font-size: 12px; }
+        .app-dialog { width: min(520px, calc(100% - 28px)); max-height: min(80vh, 720px); padding: 0; border: 0; border-radius: 12px; box-shadow: 0 18px 60px #0f172a55; color: #172033; }
+        .survey-route-dialog { width: min(760px, calc(100% - 28px)); }
+        .app-dialog::backdrop { background: #0f172a80; }
+        .app-dialog-content { padding: 22px; }
+        .app-dialog h2 { margin: 0 0 8px; }
+        .app-dialog p { color: #475569; line-height: 1.55; }
+        .modal-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 18px; }
+        .import-form { display: grid; gap: 12px; margin-top: 16px; }
+        .import-form label { display: grid; gap: 6px; font-size: 14px; font-weight: 600; }
+        .import-form input { width: 100%; padding: 9px; border: 1px solid #cbd5e1; border-radius: 7px; }
+        .import-help { margin: 0; font-size: 13px; }
+        .geoserver-form input { width: 100%; padding: 9px; border: 1px solid #cbd5e1; border-radius: 7px; }
+        .modal-status { min-height: 20px; margin: 0; font-size: 13px; }
+        .modal-status.error-text { color: #b91c1c; }
+        .modal-status.success-text { color: #166534; }
+        .import-layer-list { max-height: 180px; overflow: auto; margin: 12px 0 0; padding: 0; list-style: none; }
+        .import-layer-list li { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 8px 0; border-top: 1px solid #e2e8f0; font-size: 13px; }
+        .import-layer-list .button { padding: 6px 9px; font-size: 12px; }
+        .waypoint-coordinates { margin: 0; color: #64748b; font-size: 13px; }
+        .survey-route-origin { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; padding: 10px; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 13px; }
+        .survey-route-results { display: grid; gap: 10px; }
+        .survey-route-result { padding: 12px; border: 1px solid #dbe3ee; border-radius: 9px; background: #f8fafc; }
+        .survey-route-result h3 { margin: 0 0 6px; font-size: 15px; }
+        .survey-route-result p { margin: 0 0 8px; font-size: 13px; }
+        .survey-route-result ol { max-height: 120px; overflow: auto; margin: 0 0 10px; padding-left: 22px; color: #475569; font-size: 12px; }
+        .survey-route-result .button { padding: 7px 10px; font-size: 12px; }
+        .survey-route-number { border: 0; background: transparent; }
+        .survey-route-number span { display: grid; width: 26px; height: 26px; place-items: center; border: 2px solid #fff; border-radius: 50%; background: #dc2626; box-shadow: 0 1px 5px #0f172a88; color: #fff; font-size: 12px; font-weight: 700; }
+        .import-form textarea, .import-form select { width: 100%; padding: 9px; border: 1px solid #cbd5e1; border-radius: 7px; font: inherit; }
+        .format-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+        .profile-name { margin: 16px 0 4px; font-size: 19px; font-weight: 700; color: #172033 !important; }
+        .profile-details { margin-top: 0; }
+        .activity-panel { margin: 0 20px 20px; padding: 18px; border: 1px solid #dbe3ee; border-radius: 12px; background: #fff; box-shadow: 0 4px 14px #0f172a0a; }
+        .activity-panel[hidden] { display: none; }
+        .activity-panel h2, .activity-panel h3 { margin: 0 0 12px; }
+        .activity-warning { margin: 0 0 14px; padding: 10px 12px; border-radius: 8px; background: #fff7ed; color: #9a3412; font-size: 13px; line-height: 1.5; }
+        .activity-controls { display: flex; flex-wrap: wrap; align-items: end; gap: 10px; }
+        .activity-field { display: grid; gap: 5px; font-size: 13px; font-weight: 600; }
+        .activity-field input, .activity-field select { min-height: 38px; padding: 8px 10px; border: 1px solid #cbd5e1; border-radius: 7px; color: #172033; font: inherit; }
+        .activity-field input { width: min(280px, 100%); }
+        .activity-stats { display: grid; grid-template-columns: repeat(4, minmax(100px, 1fr)); gap: 10px; margin: 16px 0; }
+        .activity-stat { padding: 12px; border-radius: 9px; background: #f8fafc; }
+        .activity-stat span { display: block; color: #64748b; font-size: 12px; }
+        .activity-stat strong { display: block; margin-top: 5px; font-size: 20px; font-variant-numeric: tabular-nums; }
+        .activity-status { min-height: 20px; margin: 10px 0 0; color: #475569; font-size: 13px; }
+        .activity-status.error-text { color: #b91c1c; }
+        .activity-history { margin: 18px 0 0; padding: 0; list-style: none; }
+        .activity-history li { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 11px 0; border-top: 1px solid #e2e8f0; }
+        .activity-history strong, .activity-history span { display: block; }
+        .activity-history span { margin-top: 4px; color: #64748b; font-size: 12px; }
+        .activity-history .button { flex: 0 0 auto; padding: 7px 10px; font-size: 12px; }
+        @media (max-width: 650px) {
+            .brand-title span { max-width: 180px; }
+            .notice { margin-right: 10px; margin-left: 10px; }
+            .map-wrap { margin: 10px; }
+            #map { height: 68vh; min-height: 360px; }
+            .records { margin: 10px; }
+            .activity-panel { margin: 10px; padding: 14px; }
+            .activity-stats { grid-template-columns: repeat(2, minmax(90px, 1fr)); }
+            .activity-controls { align-items: stretch; }
+            .activity-field, .activity-field input, .activity-field select { width: 100%; }
+            .records-content { padding: 0 12px 14px; }
+        }
